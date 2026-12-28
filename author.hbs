@@ -42,6 +42,30 @@
 				</a>
 			</li>
 		{{/if}}
+		{{#if instagram}}
+			<li>
+				<a href="{{social_url type="instagram"}}" title="Instagram">
+					{{!--
+					<span class="icon">
+						{{> icons/brands/instagram}}
+					</span>
+					--}}
+					{{instagram}}
+				</a>
+			</li>
+		{{/if}}
+		{{#if youtube}}
+			<li>
+				<a href="{{social_url type="youtube"}}" title="YouTube">
+					{{!--
+					<span class="icon">
+						{{> icons/brands/youtube}}
+					</span>
+					--}}
+					{{youtube}}
+				</a>
+			</li>
+		{{/if}}
 	</ul>
 </header>
 

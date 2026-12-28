@@ -5,12 +5,12 @@
 		</a>
 	</li>
 	<li>
-		<a href="https://instagram.com/makerforceio" class="icon icon-medium" title="Instagram">
+		<a href="{{#if @site.instagram}}{{social_url type="instagram"}}{{else}}https://instagram.com/makerforceio{{/if}}" class="icon icon-medium" title="Instagram">
 			{{> icons/brands/instagram}}
 		</a>
 	</li>
 	<li>
-		<a href="https://www.youtube.com/channel/UCtcONK2U5n50hQ7Ji0zagvQ" class="icon icon-medium" title="YouTube">
+		<a href="{{#if @site.youtube}}{{social_url type="youtube"}}{{else}}https://www.youtube.com/channel/UCtcONK2U5n50hQ7Ji0zagvQ{{/if}}" class="icon icon-medium" title="YouTube">
 			{{> icons/brands/youtube}}
 		</a>
 	</li>
