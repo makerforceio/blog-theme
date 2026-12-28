@@ -1,0 +1,31 @@
+{{#if @site.members_enabled}}
+{{#unless @site.members_invite_only}}
+{{#unless @member}}
+<section class="newsletter">
+	<h2 class="newsletter-title">Subscribe to the newsletter</h2>
+	<p class="newsletter-description">Get new posts from {{@site.title}} by email.</p>
+	<form class="newsletter-form" data-members-form="subscribe">
+		<div class="newsletter-fields">
+			<label class="newsletter-label" for="newsletter-email">Email</label>
+			<input
+				id="newsletter-email"
+				class="newsletter-email"
+				data-members-email
+				type="email"
+				required="true"
+				placeholder="you@example.com"
+				autocomplete="email"
+			/>
+			<button class="newsletter-button" type="submit">
+				<span class="newsletter-button-default">Subscribe</span>
+				<span class="newsletter-button-loading">Subscribing…</span>
+				<span class="newsletter-button-success">Check your inbox</span>
+			</button>
+		</div>
+		<p class="newsletter-error" data-members-error></p>
+		<p class="newsletter-success">Thanks — check your inbox to confirm your subscription.</p>
+	</form>
+</section>
+{{/unless}}
+{{/unless}}
+{{/if}}
