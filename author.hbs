@@ -32,13 +32,37 @@
 		{{/if}}
 		{{#if twitter}}
 			<li>
-				<a href="{{twitter_url}}" title="Twitter">
+				<a href="{{social_url type="twitter"}}" title="Twitter">
 					{{!--
 					<span class="icon">
 						{{> icons/brands/twitter}}
 					</span>
 					--}}
 					{{twitter}}
+				</a>
+			</li>
+		{{/if}}
+		{{#if instagram}}
+			<li>
+				<a href="{{social_url type="instagram"}}" title="Instagram">
+					{{!--
+					<span class="icon">
+						{{> icons/brands/instagram}}
+					</span>
+					--}}
+					{{instagram}}
+				</a>
+			</li>
+		{{/if}}
+		{{#if youtube}}
+			<li>
+				<a href="{{social_url type="youtube"}}" title="YouTube">
+					{{!--
+					<span class="icon">
+						{{> icons/brands/youtube}}
+					</span>
+					--}}
+					{{youtube}}
 				</a>
 			</li>
 		{{/if}}
