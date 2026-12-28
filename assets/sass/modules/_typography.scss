@@ -25,7 +25,11 @@ $font-families: (
 );
 
 @mixin font-family($type: default) {
-	font-family: map-get($font-families, $type);
+	@if $type == default {
+		font-family: var(--gh-font-body, "Roboto Slab", "Helvetica Neue", "Helvetica", "sans-serif");
+	} @else {
+		font-family: map-get($font-families, $type);
+	}
 }
 
 $font-types: (

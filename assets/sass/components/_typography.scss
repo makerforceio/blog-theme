@@ -1,6 +1,7 @@
 // Headers
 
 h1, h2, h3, h4, h5, h6 {
+	font-family: var(--gh-font-heading, "Roboto Slab", "Helvetica Neue", "Helvetica", "sans-serif");
 	@include font-type(heading);
 	@include line-height(heading);
 	@include paragraphing(paragraph);
